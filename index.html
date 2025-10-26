@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>游春图 A Spring Outing</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      background-color: white;
+      color: black;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      text-align: center;
+      transition: opacity 2s ease-in;
+      opacity: 0;
+    }
+    body.loaded {
+      opacity: 1;
+    }
+    .container {
+      max-width: 960px;
+      width: 90%;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+    h1 {
+      font-size: 2em;
+      font-weight: 600;
+      margin-bottom: 0.3em;
+    }
+    h2 {
+      font-size: 1.2em;
+      font-weight: 400;
+      margin-top: 0;
+      margin-bottom: 1.5em;
+    }
+    .info {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 2em;
+      font-size: 1em;
+    }
+    .info-left {
+      text-align: left;
+    }
+    .info-right {
+      text-align: right;
+    }
+    iframe {
+      width: 100%;
+      aspect-ratio: 16/9;
+      border: none;
+    }
+    footer {
+      font-size: 0.9em;
+      margin-top: 2em;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="info">
+      <div class="info-left">
+        <h1>游春图  A Spring Outing</h1>
+        <h2>凌玄  Xuan Ling</h2>
+      </div>
+      <div class="info-right">
+        <div>2025</div>
+        <div>9’52’’</div>
+      </div>
+    </div>
+
+    <iframe src="https://player.vimeo.com/video/1130602645?h=0&title=0&byline=0&portrait=0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+
+    <footer>© 2025 Xuan Ling All Rights Reserved</footer>
+  </div>
+
+  <script>
+    window.addEventListener('load', () => {
+      document.body.classList.add('loaded');
+    });
+  </script>
+</body>
+</html>
